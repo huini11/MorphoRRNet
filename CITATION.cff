@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "MorphoRRNet: A Compact Piecewise-Linear Network with Scale-Free R-R Fusion for Cross-Database and Inter-Patient ECG Arrhythmia Classification"
+message: "If you use this software or benchmark suite, please cite it as below."
+type: software
+authors:
+  - family-names: Hu
+    given-names: Chao
+    affiliation: "Department of Medical Artificial Intelligence, Eulji University, Republic of Korea"
+    email: "2026262214@g.eulji.ac.kr"
+repository-code: "https://github.com/huini11/MorphoRRNet"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
+keywords:
+  - electrocardiogram
+  - cross-database generalization
+  - inter-patient arrhythmia classification
+  - post-training quantization
+  - depthwise-separable convolution
+  - logit-adjusted focal loss

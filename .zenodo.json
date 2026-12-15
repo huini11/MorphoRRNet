@@ -1,0 +1,20 @@
+{
+  "title": "MorphoRRNet: A Compact Piecewise-Linear Network with Scale-Free R-R Fusion for Cross-Database and Inter-Patient ECG Arrhythmia Classification",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Hu, Chao",
+      "affiliation": "Department of Medical Artificial Intelligence, Eulji University, Republic of Korea"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Electrocardiogram",
+    "Cross-database generalization",
+    "Inter-patient arrhythmia classification",
+    "Post-training quantization",
+    "Depthwise-separable convolution",
+    "Logit-adjusted focal loss"
+  ],
+  "description": "Official PyTorch source code, strictly causal forward-only preprocessing and streaming Pan-Tompkins QRS detection scripts, simulated W8A8 and x86 native fbgemm INT8 benchmarks, SHA-256 split manifests, and five-seed experimental logs for MorphoRRNet."
+}
