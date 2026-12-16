@@ -1,7 +1,13 @@
 # MorphoRRNet — Open Reproducibility Repository & Supplementary Code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25285897.svg)](https://doi.org/10.5281/zenodo.25285897)
+[![GitHub](https://img.shields.io/badge/GitHub-huini11%2FMorphoRRNet-181717?logo=github)](https://github.com/huini11/MorphoRRNet)
+
 Accompanying source code, deterministic SHA-256 dataset split manifests, and five-seed experimental logs for:
 > **A Compact Piecewise-Linear Network with Scale-Free R–R Fusion for Cross-Database and Inter-Patient ECG Arrhythmia Classification**
+
+- **Source Repository**: https://github.com/huini11/MorphoRRNet
+- **Permanent Zenodo Archive (v1.0.0)**: https://doi.org/10.5281/zenodo.25285897 (Concept DOI: https://doi.org/10.5281/zenodo.25285896)
 
 ## 1. Key Features
 - **100% Causal Streaming Signal Chain**: Forward-only 3rd-order Butterworth IIR bandpass filtering (`sosfilt`, 24-byte state) and strictly causal streaming Pan–Tompkins R-peak detection (`lfilter` + running `SPKI`/`NPKI` envelope tracker; `2.22 KB` total streaming state).

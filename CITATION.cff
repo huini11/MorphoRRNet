@@ -8,6 +8,8 @@ authors:
     affiliation: "Department of Medical Artificial Intelligence, Eulji University, Republic of Korea"
     email: "2026262214@g.eulji.ac.kr"
 repository-code: "https://github.com/huini11/MorphoRRNet"
+doi: "10.5281/zenodo.25285897"
+url: "https://doi.org/10.5281/zenodo.25285896"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-16"
